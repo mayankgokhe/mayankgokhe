@@ -30,7 +30,8 @@
 ```javascript
 const mayank = {
     pronouns: "He" | "Him",
-    goals: "Preparing for JEE 2026",
+    goals: "-Build my first project on GitHub 🚀
+            -Keep learning and exploring coding languages like Python and JavaScript",
     currentlyLearning: ["Python", "JavaScript"],
     hobbies: ["Math", "Solving Puzzles", "Playing Chess"],
     funFact: "I'm new to coding but excited to learn!"

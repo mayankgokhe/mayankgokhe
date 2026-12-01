@@ -31,8 +31,8 @@
 const mayank = {
     pronouns: "He" | "Him",
     goals: "-Build my first project on GitHub 🚀
-            -Keep learning and exploring coding languages like Python and JavaScript",
-    currentlyLearning: ["Python", "JavaScript"],
+            -Keep learning and exploring coding languages like Python, java and JavaScript",
+    currentlyLearning: ["Python", "JavaScript","java"],
     hobbies: ["Math", "Solving Puzzles", "Playing Chess"],
     funFact: "I'm new to coding but excited to learn!"
 };

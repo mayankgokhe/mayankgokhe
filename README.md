@@ -57,8 +57,8 @@ const mayank = {
 ## `~/` GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mayankgokhe&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats for Mayank Gokhe" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankgokhe&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages in public repositories" />
+  <a href="https://github.com/mayankgokhe"><img src="https://img.shields.io/badge/GitHub-Visit%20my%20profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub profile" /></a>
+  <a href="https://github.com/mayankgokhe?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore%20my%20projects-27E879?style=for-the-badge&logo=github&logoColor=111111" alt="Explore my public repositories" /></a>
 </div>
 
 ## `@` Find me online
